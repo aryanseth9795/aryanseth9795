@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- ANIMATED HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=250&section=header&text=Aryan%20Seth&fontSize=64&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=GenAI%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Full-Stack&descAlignY=62&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11&height=250&section=header&text=Aryan%20Seth&fontSize=64&fontColor=fff&animation=fadeIn&fontAlignY=40&desc=GenAI%20%C2%B7%20Agentic%20Systems%20%C2%B7%20Full-Stack&descAlignY=62&descSize=18" width="100%"/>
 
 <!-- ANIMATED TYPING -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=LangGraph+agents+that+ship+to+production+%F0%9F%A4%96;Real-time+systems%3A+WebSockets+%2B+Redis+%2B+Postgres+%E2%9A%A1;3+GenAI+apps+live+in+production+%F0%9F%9A%80;Open+to+Backend+%2F+Full-Stack+%2F+GenAI+roles+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=LangGraph+agents+that+ship+to+production+%F0%9F%A4%96;Real-time+systems%3A+WebSockets+%2B+Redis+%2B+Postgres+%E2%9A%A1;3+GenAI+apps+live+in+production+%F0%9F%9A%80;Open+to+Backend+%2F+Full-Stack+%2F+GenAI+roles+%F0%9F%91%A8%E2%80%8D%F0%9F%92%BB" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -27,11 +27,11 @@
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://aryantechie.in">
+  <a href="https://aryanseth.in">
     <img src="https://img.shields.io/badge/Portfolio-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   &nbsp;
-  <a href="https://aryantechie.in/resume.pdf">
+  <a href="https://aryanseth.in/resume.pdf">
     <img src="https://img.shields.io/badge/Resume-View%20PDF-EA4335?style=for-the-badge&logo=readdotcv&logoColor=white"/>
   </a>
 </p>
@@ -62,7 +62,7 @@ const aryan = {
 - ⚡ Built **Stock Labs** — event-driven crypto paper-trading platform validated at **~1,000 concurrent users**
 - 🏭 Shipped **3 production GenAI apps** at UltraTech (Navigo, FuelInsights, Sentiment Pulse) on the Azure ecosystem
 - 🧠 **700+ DSA problems** solved across LeetCode & CodeChef · **AWS Cloud Practitioner Essentials**
-- 💼 **Open to Backend / Full-Stack / GenAI SDE roles** — [📄 Resume](https://aryantechie.in/resume.pdf)
+- 💼 **Open to Backend / Full-Stack / GenAI SDE roles** — [📄 Resume](https://aryanseth.in/resume.pdf)
 
 <br/>
 
@@ -75,6 +75,10 @@ const aryan = {
 <div align="center">
 
 ## 🛠️ Tech Arsenal
+
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="TypeScript, Python, Next.js, React, Node.js, FastAPI, React Native, LangGraph, LangChain, PostgreSQL, Redis, MongoDB, ChromaDB, Azure, Docker"/>
+</p>
 
 **Languages**
 <p>
@@ -122,6 +126,10 @@ const aryan = {
 
 ## 💼 Experience
 
+<p align="center">
+  <img src="./assets/journey.svg" width="100%" alt="Joined IIIT Bhagalpur August 2021, B.Tech in ECE May 2025, SDE Intern at UltraTech August 2025, software engineer at FilFlo May 2026"/>
+</p>
+
 <table>
 <tr>
 <td width="70px" align="center">
@@ -157,10 +165,20 @@ const aryan = {
 ## 🚀 Featured Projects
 
 <!-- JOBBERAI -->
-<details open>
-<summary>
-  <img src="https://img.shields.io/badge/🤖 JobberAI-Autonomous Job Application Agent-00D9FF?style=for-the-badge&logoColor=white"/>
-</summary>
+<p align="center">
+  <img src="./assets/jobberai.svg" width="100%" alt="JobberAI: reads a job post, drafts the cold email, waits for my yes. By hand about 10 minutes, with JobberAI under 60 seconds."/>
+</p>
+
+[![Live Demo](https://img.shields.io/badge/🔴_Live-jobberai.aryanseth.in-A83279?style=flat-square)](https://jobberai.aryanseth.in)
+[![Backend](https://img.shields.io/badge/⚙️_Backend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/jobberai_backend)
+[![Frontend](https://img.shields.io/badge/💻_Frontend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/jobberai_frontend)
+
+<p align="center">
+  <img src="./assets/agent.svg" width="100%" alt="JobberAI step by step: read the job post, match my profile, skip duplicates, write the email, wait for my yes"/>
+</p>
+
+<details>
+<summary><b>How JobberAI works</b></summary>
 
 <br/>
 
@@ -175,19 +193,22 @@ const aryan = {
 | 📬 Delivery | Bulk send via Resend API with auto-attached resume PDF + real-time delivery receipts |
 | 🗄️ Audit trail | Application metadata, email threads and status transitions persisted to MongoDB |
 
-[![Live Demo](https://img.shields.io/badge/🔴_Live-jobberai.aryantechie.in-00D9FF?style=flat-square)](https://jobberai.aryantechie.in)
-[![Backend](https://img.shields.io/badge/⚙️_Backend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/jobberai_backend)
-[![Frontend](https://img.shields.io/badge/💻_Frontend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/jobberai_frontend)
-
 </details>
 
 <br/>
 
 <!-- STOCK LABS -->
+<p align="center">
+  <img src="./assets/stocklabs.svg" width="100%" alt="Stock Labs: crypto paper trading with live prices, ticking every second."/>
+</p>
+
+[![Live Demo](https://img.shields.io/badge/🔴_Live-stocklabs.aryanseth.in-A83279?style=flat-square)](https://stocklabs.aryanseth.in)
+[![Web](https://img.shields.io/badge/💻_Web-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/stocklabs_frontend)
+[![API](https://img.shields.io/badge/⚙️_API-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/stocklabs_backend)
+[![App](https://img.shields.io/badge/📱_App-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/stocklab_app)
+
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/📈 Stock Labs-Crypto Paper Trading Platform-7C3AED?style=for-the-badge&logoColor=white"/>
-</summary>
+<summary><b>How Stock Labs works</b></summary>
 
 <br/>
 
@@ -202,20 +223,22 @@ const aryan = {
 | 🔐 Auth | JWT with **refresh-token rotation**, zero session-fixation exposure |
 | 🧾 Data integrity | ACID transactions via Prisma/PostgreSQL — zero anomalies under concurrent buy/sell collisions |
 
-[![Live Demo](https://img.shields.io/badge/🔴_Live-stocklabs.aryantechie.in-7C3AED?style=flat-square)](https://stocklabs.aryantechie.in)
-[![Web](https://img.shields.io/badge/💻_Web-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/stocklabs_frontend)
-[![API](https://img.shields.io/badge/⚙️_API-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/stocklabs_backend)
-[![App](https://img.shields.io/badge/📱_App-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/stocklab_app)
-
 </details>
 
 <br/>
 
 <!-- FINZZ -->
+<p align="center">
+  <img src="./assets/finzz.svg" width="100%" alt="Finzz: shared expenses that count only once both people agree."/>
+</p>
+
+[![Live Demo](https://img.shields.io/badge/🔴_Live-finzz.aryanseth.in-A83279?style=flat-square)](https://finzz.aryanseth.in)
+[![Backend](https://img.shields.io/badge/⚙️_Backend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/finzz-backend)
+[![Frontend](https://img.shields.io/badge/💻_Frontend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/Finzz-Frontend)
+[![App](https://img.shields.io/badge/📱_App-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/finzz_app)
+
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/💰 Finzz-P2P Finance App-16A34A?style=for-the-badge&logoColor=white"/>
-</summary>
+<summary><b>How Finzz works</b></summary>
 
 <br/>
 
@@ -228,20 +251,20 @@ const aryan = {
 | 🔄 Month-end rollover | Backend engine computes net unsettled balances and auto-generates carry-forward entries at period close |
 | 📄 Offline PDF reports | On-device generator: colour-coded Sent-vs-Received bars, auto-scaled daily spending charts, one-tap share sheet — **no server round-trip** |
 
-[![Live Demo](https://img.shields.io/badge/🔴_Live-finzz.aryantechie.in-16A34A?style=flat-square)](https://finzz.aryantechie.in)
-[![Backend](https://img.shields.io/badge/⚙️_Backend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/finzz-backend)
-[![Frontend](https://img.shields.io/badge/💻_Frontend-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/Finzz-Frontend)
-[![App](https://img.shields.io/badge/📱_App-GitHub-181717?style=flat-square&logo=github)](https://github.com/aryanseth9795/finzz_app)
-
 </details>
 
 <br/>
 
 <!-- UR SHOP -->
+<p align="center">
+  <img src="./assets/urshop.svg" width="100%" alt="UR Shop: a real shop on web and mobile. One order, one item off the shelf."/>
+</p>
+
+[![Live Demo](https://img.shields.io/badge/🔴_Live-urshop.aryanseth.in-A83279?style=flat-square)](https://urshop.aryanseth.in)
+![Private](https://img.shields.io/badge/🔒_Repo-Private_(Paid_Engagement)-6B7280?style=flat-square)
+
 <details>
-<summary>
-  <img src="https://img.shields.io/badge/🛒 UR Shop-Production E--Commerce (Paid Client)-F97316?style=for-the-badge&logoColor=white"/>
-</summary>
+<summary><b>How UR Shop works</b></summary>
 
 <br/>
 
@@ -255,9 +278,6 @@ const aryan = {
 | 🚀 Performance | **Sub-200 ms** perceived loads on 3G via TanStack Query — request dedup, stale-while-revalidate, optimistic mutations |
 | 🏗️ Standards | Feature-slice architecture, atomic component library, server-side validation, centralized error boundaries |
 
-[![Live Demo](https://img.shields.io/badge/🔴_Live-urshop.aryantechie.in-F97316?style=flat-square)](https://urshop.aryantechie.in)
-![Private](https://img.shields.io/badge/🔒_Repo-Private_(Paid_Engagement)-6B7280?style=flat-square)
-
 </details>
 
 <br/>
@@ -266,8 +286,8 @@ const aryan = {
 
 | Project | Stack | Links |
 |---|---|---|
-| **ChatsUp** — real-time chat app | Socket.IO · React · Redux · Node.js · MongoDB · Cloudinary | [Live](https://chatsup.aryantechie.in) · [Web](https://github.com/aryanseth9795/chat-app-frontend) · [API](https://github.com/aryanseth9795/chat-app-backend) |
-| **Portfolio** — personal site | Next.js · TypeScript | [Live](https://aryantechie.in) · [Code](https://github.com/aryanseth9795/portfolio) |
+| **ChatsUp** — real-time chat app | Socket.IO · React · Redux · Node.js · MongoDB · Cloudinary | [Live](https://chatsup.aryanseth.in) · [Web](https://github.com/aryanseth9795/chat-app-frontend) · [API](https://github.com/aryanseth9795/chat-app-backend) |
+| **Portfolio** — personal site | Next.js · TypeScript | [Live](https://aryanseth.in) · [Code](https://github.com/aryanseth9795/portfolio) |
 
 ---
 
@@ -288,10 +308,6 @@ const aryan = {
 <br/><br/>
 
 <img width="60%" src="https://streak-stats.demolab.com/?user=aryanseth9795&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=FF6B6B&currStreakLabel=00D9FF" />
-
-<br/><br/>
-
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=aryanseth9795&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
@@ -331,6 +347,10 @@ const aryan = {
 
 ## 🎓 Education & Achievements
 
+<p align="center">
+  <img src="./assets/numbers.svg" width="100%" alt="700+ DSA problems solved, 3 GenAI apps in production, about 1,000 concurrent users tested, under 60 seconds per job application"/>
+</p>
+
 <div align="center">
 
 | | |
@@ -357,11 +377,11 @@ const aryan = {
   <img src="https://img.shields.io/badge/Email-Hire%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://aryantechie.in">
-  <img src="https://img.shields.io/badge/Portfolio-aryantechie.in-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<a href="https://aryanseth.in">
+  <img src="https://img.shields.io/badge/Portfolio-aryanseth.in-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
 &nbsp;
-<a href="https://aryantechie.in/resume.pdf">
+<a href="https://aryanseth.in/resume.pdf">
   <img src="https://img.shields.io/badge/Resume-View%20PDF-EA4335?style=for-the-badge&logo=readdotcv&logoColor=white"/>
 </a>
 
@@ -372,4 +392,4 @@ const aryan = {
 </div>
 
 <!-- ANIMATED FOOTER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=11&height=120&section=footer&animation=fadeIn" width="100%"/>
